@@ -2070,6 +2070,25 @@ entries:
     version: 0.2.6
   core-crd:
   - apiVersion: v2
+    appVersion: v3.149.0
+    created: "2026-12-16T12:52:04.469331449Z"
+    dependencies:
+    - alias: common
+      name: common
+      repository: oci://registry-1.docker.io/bitnamicharts
+      version: 2.x.x
+    description: A Helm chart for Kubernetes
+    digest: e129b76b0dbe8c88ccc9e0fdddc9b473f4f0903e615eaea578989808fccf8845
+    maintainers:
+    - email: hello@calyptia.com
+      name: Calyptia
+      url: www.calyptia.com
+    name: core-crd
+    type: application
+    urls:
+    - https://github.com/chronosphereio/calyptia-charts/releases/download/core-crd-3.149.0/core-crd-3.149.0.tgz
+    version: 3.149.0
+  - apiVersion: v2
     appVersion: v3.144.0
     created: "2026-11-19T01:50:25.874012033Z"
     dependencies:
@@ -4768,6 +4787,27 @@ entries:
     - https://github.com/calyptia/charts/releases/download/core-crd-2.0.0/core-crd-2.0.0.tgz
     version: 2.0.0
   core-instance:
+  - apiVersion: v2
+    appVersion: v3.149.0
+    created: "2026-12-16T12:52:04.693571196Z"
+    dependencies:
+    - alias: common
+      name: common
+      repository: oci://registry-1.docker.io/bitnamicharts
+      version: 2.x.x
+    description: Calyptia Core Instance chart
+    digest: 52ac752c5e89b57f21e68f8bb9b48df3ece85cbe49114329c2beea15334ce2df
+    home: https://calyptia.com/products/core/
+    icon: https://storage.googleapis.com/calyptia_public_resources_bucket/logo-darkmode.svg
+    maintainers:
+    - email: hello@calyptia.com
+      name: Calyptia
+      url: www.calyptia.com
+    name: core-instance
+    type: application
+    urls:
+    - https://github.com/chronosphereio/calyptia-charts/releases/download/core-instance-3.149.0/core-instance-3.149.0.tgz
+    version: 3.149.0
   - apiVersion: v2
     appVersion: v3.144.0
     created: "2026-11-19T01:50:26.030461694Z"
@@ -8160,6 +8200,27 @@ entries:
     - https://github.com/calyptia/charts/releases/download/core-instance-0.0.1/core-instance-0.0.1.tgz
     version: 0.0.1
   core-operator:
+  - apiVersion: v2
+    appVersion: v3.149.0
+    created: "2026-12-16T12:52:04.934466547Z"
+    dependencies:
+    - alias: common
+      name: common
+      repository: oci://registry-1.docker.io/bitnamicharts
+      version: 2.x.x
+    description: Calyptia Core Operator chart
+    digest: 372a5c2f3f65704c89066a3bc0ccdb9283e4f8e66c7d40afc4a431e0b1c8096b
+    home: https://calyptia.com/products/core/
+    icon: https://storage.googleapis.com/calyptia_public_resources_bucket/logo-darkmode.svg
+    maintainers:
+    - email: hello@calyptia.com
+      name: Calyptia
+      url: www.calyptia.com
+    name: core-operator
+    type: application
+    urls:
+    - https://github.com/chronosphereio/calyptia-charts/releases/download/core-operator-3.149.0/core-operator-3.149.0.tgz
+    version: 3.149.0
   - apiVersion: v2
     appVersion: v3.144.0
     created: "2026-11-19T01:50:26.180648156Z"
@@ -11791,4 +11852,4 @@ entries:
     urls:
     - https://github.com/calyptia/charts/releases/download/fluentd-0.1.0/fluentd-0.1.0.tgz
     version: 0.1.0
-generated: "2026-11-19T01:50:26.182217093Z"
+generated: "2026-12-16T12:52:04.936358663Z"
